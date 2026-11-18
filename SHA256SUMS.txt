@@ -1,1 +1,1 @@
-11558a3ab19754dc2f0da925fd92a3800391d1eb3c91a3d4f027f94daf5ca7a4 *xray-backend-release.tar.gz
+f5e96ebad4b9be347ecc255ae346e5dfdff7c4989df7f30c939ae9177feacd45 *xray-backend-release.tar.gz
